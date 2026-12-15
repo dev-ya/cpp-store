@@ -5,7 +5,7 @@
 #include <vector>
 #include <cstddef>
 
-#include "include/front-end/token.hpp"
+#include "front-end/token.hpp"
 
 namespace cppstore
 {
